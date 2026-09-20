@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1b4aa8896cd526f7fee486ab",
+  "owner": "xkrdrqttsd",
+  "repo": "page-288d188c25346229cdf570ea",
+  "title": "Dogess",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "288d188c25346229cdf570ea",
+      "a": "Dogess",
+      "b": "稳定全球clash加速器",
+      "entity": "Dogess",
+      "brand": "Dogess",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b7396d7e503f9fe097162f687562994e2068d5b6450a40d5bdbe3b407de009dd",
+      "content": {
+        "primary_entity": "Dogess",
+        "keyword1": "Dogess",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，Dogess 面向需要跨境访问与低延迟连接的日常用户，提供从基础版到团队版的多档订阅方案。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、5 台设备并带 IPLC 专线；团队版每月 1000GB、20 台设备。可按月或按年付费，按年付分别只需 ¥150、¥350、¥850。",
+          "AI_HERO_SUBTITLE": "Dogess 多端订阅与节点选择",
+          "AI_HERO_INTRO": "Dogess 提供多档订阅套餐，覆盖个人到团队的不同设备数与流量需求。用户可根据日常使用强度选择按月或按年付费，并在常见客户端中导入订阅使用。",
+          "AI_VISUAL_TITLE": "Dogess 套餐与节点速览",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_FEATURES_TITLE": "Dogess 订阅要点",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度选择合适套餐。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分级",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按使用量选择。",
+          "AI_FEATURE_TITLE_2": "设备数量对应",
+          "AI_FEATURE_TEXT_2": "3 台、5 台或 20 台同时在线，多人共享选团队版更合适。",
+          "AI_FEATURE_TITLE_3": "线路与周期",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，年付比月付更省，适合长期使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选用 Clash 系客户端，以订阅方式导入节点配置。",
+          "AI_PLANS_TITLE": "Dogess 套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与专线，团队版面向多设备共享。",
+          "AI_GUIDE_TITLE": "三步开始使用 Dogess",
+          "AI_GUIDE_INTRO": "按自身设备与流量需求完成选择与配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量，从基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与所选客户端的运行环境要求。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅地址，按客户端文档完成节点配置。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_CLOSING_TEXT": "按设备数量与流量选择 Dogess 套餐，完成订阅配置即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。个人日常使用通常基础版或旗舰版即可。",
+          "AI_FAQ_ANSWER_2": "可以。三档套餐都提供按年付选项，年付价格为十个月月费，相当于节省两个月费用。切换套餐在账户内操作，剩余时长可折算。",
+          "AI_FAQ_ANSWER_3": "基础版解锁基础流媒体，旗舰版提供全节点原生流媒体解锁，团队版使用 VIP 专属高带宽节点。不同平台内容存在差异，具体以实际播放情况为准。",
+          "AI_FAQ_ANSWER_4": "在 Dogess 账户中生成订阅链接后，按所用客户端文档导入即可。手机与桌面客户端通常直接扫码或粘贴链接，路由器需要手动填入订阅地址。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线并针对游戏加速优化，延迟表现更适合实时对战。团队版提供企业定制路由，可根据办公场景调整线路。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "可以按月付转成年付吗？",
+          "AI_FAQ_QUESTION_3": "不同套餐的流媒体解锁有区别吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "游戏加速该选哪个套餐？",
+          "AI_FAQ_TITLE": "套餐与订阅常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "galleryf.cn",
+    "host": "galleryf.cn"
+  },
+  "file_hashes": {
+    "index.html": "26cdbc80f0dbbdde4afc9a844d9eeb9c367dd2be51351622cdf98d6f88064bbb",
+    "sitemap.xml": "c69e04ebb5fef5795634311c35d8fa7e8f4eb64b57d861705487a7720556bcca",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3a3fa3ae81adb6f4175c32ca7154ccc47e379045b3c4e8def25a92cc7e074525",
+    "robots.txt": "5f7adfeda2207e0459c5198e3fc35e3ff997b43a169921774fb9f11cdc9fdeb7",
+    "a2af171ed4362588791195797ba3102a.txt": "37d157ed8f7d8ae2418d0fb8d35ee77e59bc116b6c449b9edda747232bc3b263"
+  },
+  "revision": "33dd4a0f7657a01b454374480dba3cb570532b121e4f193767163819a511b124"
+}
